@@ -15,7 +15,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 
 // Welcome video: set NEXT_PUBLIC_WELCOME_VIDEO_URL (an .mp4 in Supabase Storage, like StartAbroad) when it's recorded.
-const VIDEO_URL = process.env.NEXT_PUBLIC_WELCOME_VIDEO_URL || "";
+const VIDEO_URL = process.env.NEXT_PUBLIC_WELCOME_VIDEO_URL || "/navigator-intro-v1.mp4";
 
 export default function Dashboard() {
   const { user, profile, saveProfile } = usePortal();
