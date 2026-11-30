@@ -15,7 +15,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 
 // Welcome video: set NEXT_PUBLIC_WELCOME_VIDEO_URL (an .mp4 in Supabase Storage, like StartAbroad) when it's recorded.
-const VIDEO_URL = process.env.NEXT_PUBLIC_WELCOME_VIDEO_URL || "/navigator-intro-v1.mp4";
+const VIDEO_URL = process.env.NEXT_PUBLIC_WELCOME_VIDEO_URL || "/navigator-intro-v2.mp4";
 
 export default function Dashboard() {
   const { user, profile, saveProfile } = usePortal();
@@ -163,12 +163,12 @@ export default function Dashboard() {
           <div className="relative overflow-hidden rounded-xl bg-black shadow-md">
             {playing && VIDEO_URL ? (
               <div className="aspect-video">
-                <video className="h-full w-full object-cover" controls autoPlay poster="/navigator-intro-thumb-v1.jpg" src={VIDEO_URL} />
+                <video className="h-full w-full object-cover" controls autoPlay poster="/navigator-intro-thumb-v2.jpg" src={VIDEO_URL} />
               </div>
             ) : (
               <div className="relative">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/navigator-intro-thumb-v1.jpg" alt="Welcome to XploreVietnam" className="aspect-video h-auto w-full object-cover" />
+                <img src="/navigator-intro-thumb-v2.jpg" alt="Welcome to XploreVietnam" className="aspect-video h-auto w-full object-cover" />
                 <button
                   onClick={() => (VIDEO_URL ? setPlaying(true) : toast("Your welcome video is on its way."))}
                   className="group absolute inset-0 flex items-center justify-center bg-black/20 transition-colors hover:bg-black/30"
