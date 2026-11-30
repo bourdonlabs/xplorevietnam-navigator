@@ -93,7 +93,7 @@ export function buildJourney(visaType: string | null, moveDate: string | null): 
       title: "Start Collecting Visa Documents",
       description:
         "Proof of qualifications or experience, such as a degree and work references, legalised and translated. Collecting and legalising documents abroad usually takes 2–6 weeks.",
-      cta: { label: "Get my visa packet reviewed for $99 →", href: "/vietnam/visa#review" },
+      cta: { label: "Get my visa application checked for $99 →", href: "/vietnam/visa#review" },
       date: addMonths(t, -4),
     },
     residence &&

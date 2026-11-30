@@ -571,7 +571,7 @@ function ReviewCard({
   return (
     <div className="overflow-hidden rounded-xl border-2 border-primary bg-white shadow-lg ring-4 ring-primary/10 lg:sticky lg:top-8">
       <div className="bg-primary px-6 py-5 text-center">
-        <h3 className="text-2xl font-bold leading-tight text-white">Visa Packet Review</h3>
+        <h3 className="text-2xl font-bold leading-tight text-white">Visa Application Check</h3>
       </div>
       <div className="space-y-5 p-6">
         <div className="space-y-1 text-center">
@@ -579,7 +579,7 @@ function ReviewCard({
           <p className="text-sm text-gray-700">
             ${REVIEW.price} + ${REVIEW.perDependent} per dependent
           </p>
-          <p className="text-sm text-gray-700">Get Your Visa Application Packet Reviewed by an Expert</p>
+          <p className="text-sm text-gray-700">Get Your Visa Application Checked by an Expert</p>
         </div>
 
         <div className="flex items-center justify-between rounded-lg border px-3 py-3">

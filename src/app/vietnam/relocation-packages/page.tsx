@@ -120,7 +120,7 @@ export default function RelocationPackagesPage() {
           <ShieldCheck className="h-5 w-5 text-primary" />
         </span>
         <div className="flex-1">
-          <h3 className="text-lg font-semibold text-brand-navy">Just want your visa application checked? Try a Visa Packet Review</h3>
+          <h3 className="text-lg font-semibold text-brand-navy">Just want your visa application checked? Try a Visa Application Check</h3>
           <p className="mt-2 text-base leading-relaxed text-brand-ink2">
             Have our visa experts review your documents before you apply — get a written assessment within 3 business days plus a
             30-minute expert call, ideal for movers who want confidence in their paperwork without full-service support.
@@ -130,7 +130,7 @@ export default function RelocationPackagesPage() {
           <p className="text-2xl font-bold text-brand-navy">${review.unitUsd}</p>
           <p className="text-xs text-gray-700">+ ${review.perDependentUsd} per dependent</p>
           <Link href="/vietnam/visa" className="mt-2 inline-block text-sm text-primary underline">
-            Get a Visa Packet Review →
+            Get a Visa Application Check →
           </Link>
         </div>
       </div>

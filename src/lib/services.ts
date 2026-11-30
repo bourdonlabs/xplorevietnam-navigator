@@ -20,7 +20,7 @@ export const SERVICE_CATALOG: Record<
     page: "/vietnam/bank-account",
   },
   visa_review: {
-    name: "Visa Packet Review",
+    name: "Visa Application Check",
     description: "Written review of your visa documents within 3 business days plus a 30-minute expert call.",
     unitUsd: 99,
     perDependentUsd: 29,
